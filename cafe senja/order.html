@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pemesanan Makanan & Minuman</title>
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+  <header>
+    <h1>Pemesanan Kafe Senja</h1>
+    <p>Pilih menu makanan & minuman favorit Anda</p>
+  </header>
+
+  <main>
+    <section class="menu-section">
+      <h2>Menu</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h3>Cappuccino</h3>
+          <p>Rp25.000</p>
+          <input type="number" min="0" value="0" data-price="25000">
+        </div>
+        <div class="menu-item">
+          <h3>Espresso</h3>
+          <p>Rp20.000</p>
+          <input type="number" min="0" value="0" data-price="20000">
+        </div>
+        <div class="menu-item">
+          <h3>Latte</h3>
+          <p>Rp28.000</p>
+          <input type="number" min="0" value="0" data-price="28000">
+        </div>
+        <div class="menu-item">
+          <h3>Croissant</h3>
+          <p>Rp15.000</p>
+          <input type="number" min="0" value="0" data-price="15000">
+        </div>
+        <div class="menu-item">
+          <h3>Sandwich</h3>
+          <p>Rp22.000</p>
+          <input type="number" min="0" value="0" data-price="22000">
+        </div>
+      </div>
+    </section>
+
+    <section class="order-form">
+      <h2>Data Pemesan</h2>
+      <form id="orderForm">
+        <input type="text" id="nama" placeholder="Nama Anda" required>
+        <input type="text" id="meja" placeholder="Nomor Meja" required>
+        <div class="total">
+          Total: <span id="totalHarga">Rp0</span>
+        </div>
+        <button type="submit" class="btn">Pesan Sekarang</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Kafe Senja</p>
+  </footer>
+
+  <script src="order.js"></script>
+</body>
+</html>
